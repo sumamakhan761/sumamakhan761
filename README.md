@@ -1,12 +1,3 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./header-light.svg" />
-    <img alt="Sumama Khan" src="./header-dark.svg" width="100%" />
-  </picture>
-</p>
-
-<br />
 
 I am a software engineer who loves building **AI agent systems** and tools that handle real work at scale. Right now I am building **[Instance](https://github.com/sumamakhan761/tryinstance)**, an open source ManyChat alternative for autonomous AI sales agents (with its own npm MCP server), and **[BrokerOS](https://github.com/trybrokeros/brokeros)**, an agentic AI operating system for real estate brokerages and channel partner networks. I study Computer Science at IIT Patna.
 
@@ -101,5 +92,5 @@ I am a software engineer who loves building **AI agent systems** and tools that 
   &nbsp;
   <a href="https://x.com/thesumama"><img src="./connect-x.svg" alt="X" height="52" /></a>
   &nbsp;
-  <a href="mailto:hello@sumama"><img src="./connect-email.svg" alt="Email" height="52" /></a>
+  <a href="mailto:sumamakhan800@gmail.com"><img src="./connect-email.svg" alt="Email" height="52" /></a>
 </p>
