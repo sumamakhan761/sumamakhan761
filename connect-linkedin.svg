@@ -1,0 +1,7 @@
+<svg width="204" height="54" viewBox="0 0 204 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="203" height="53" rx="14" fill="#111114" stroke="#27272A" />
+  <rect x="11" y="11" width="32" height="32" rx="9" fill="#0A66C2" fill-opacity="0.2" stroke="#0A66C2" stroke-opacity="0.45" />
+  <path d="M22.5 25V33H20V25H22.5ZM21.25 23.8C20.45 23.8 19.9 23.25 19.9 22.55C19.9 21.82 20.47 21.3 21.28 21.3C22.08 21.3 22.6 21.82 22.62 22.55C22.62 23.25 22.08 23.8 21.25 23.8ZM34 33H31.5V28.7C31.5 27.6 31.1 26.85 30.1 26.85C29.33 26.85 28.88 27.37 28.68 27.87C28.61 28.05 28.59 28.3 28.59 28.55V33H26.1C26.1 33 26.13 25.75 26.1 25H28.59V26.13C28.92 25.62 29.52 24.88 30.85 24.88C32.5 24.88 34 25.96 34 28.3V33Z" fill="#60A5FA" />
+  <text x="54" y="25" fill="#FAFAFA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">LinkedIn</text>
+  <text x="54" y="40" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">/in/thesumama</text>
+</svg>

@@ -1,0 +1,5 @@
+<svg width="82" height="34" viewBox="0 0 82 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="81" height="33" rx="10" fill="#18181B" stroke="#27272A" />
+  <path d="M16 14L20 17L16 20M22 20H26" stroke="#60A5FA" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="34" y="21.5" fill="#E4E4E7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">MCP</text>
+</svg>
