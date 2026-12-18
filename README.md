@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-    <img alt="Sumama Khan" src="./assets/header-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./header-light.svg" />
+    <img alt="Sumama Khan" src="./header-dark.svg" width="100%" />
   </picture>
 </p>
 
@@ -18,7 +18,7 @@ I am a software engineer who loves building **AI agent systems** and tools that 
   <tr>
     <td width="50%" valign="top">
       <a href="https://tryinstance.vercel.app">
-        <img src="./assets/instance.jpg" alt="Instance" width="100%" />
+        <img src="./instance.jpg" alt="Instance" width="100%" />
       </a>
       <br /><br />
       <h3>Instance</h3>
@@ -26,18 +26,18 @@ I am a software engineer who loves building **AI agent systems** and tools that 
         Open source ManyChat alternative built for autonomous AI sales agents and human sales reps. Includes a visual flow builder, real-time Sales Chat closing room, Content Scheduler, Meta safety rules, multi-LLM failover, and an official MCP server (<code>instance-mcp</code>).
       </p>
       <p>
-        <a href="https://tryinstance.vercel.app"><img src="./assets/btn-live.svg" alt="Live Site" height="32" /></a>
+        <a href="https://tryinstance.vercel.app"><img src="./btn-live.svg" alt="Live Site" height="32" /></a>
         &nbsp;
-        <a href="https://github.com/sumamakhan761/tryinstance"><img src="./assets/btn-github.svg" alt="GitHub" height="32" /></a>
+        <a href="https://github.com/sumamakhan761/tryinstance"><img src="./btn-github.svg" alt="GitHub" height="32" /></a>
         &nbsp;
-        <a href="https://tryinstance.vercel.app/docs"><img src="./assets/btn-docs.svg" alt="Docs" height="32" /></a>
+        <a href="https://tryinstance.vercel.app/docs"><img src="./btn-docs.svg" alt="Docs" height="32" /></a>
         &nbsp;
-        <a href="https://www.npmjs.com/package/instance-mcp"><img src="./assets/btn-mcp.svg" alt="MCP" height="32" /></a>
+        <a href="https://www.npmjs.com/package/instance-mcp"><img src="./btn-mcp.svg" alt="MCP" height="32" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
       <a href="https://trybrokeros.com">
-        <img src="./assets/brokeros.jpg" alt="BrokerOS" width="100%" />
+        <img src="./brokeros.jpg" alt="BrokerOS" width="100%" />
       </a>
       <br /><br />
       <h3>BrokerOS</h3>
@@ -45,11 +45,11 @@ I am a software engineer who loves building **AI agent systems** and tools that 
         Open source, multi-tenant AI operating system and CRM for real estate brokerages and channel partner networks. Includes 14 role-based workspaces, a view-only Broker Portal, WhatsApp/Email/SMS/Ads outreach, AI voice calling, Prompt Studio, and a native Android auto-dialer with GPS site visits.
       </p>
       <p>
-        <a href="https://trybrokeros.com"><img src="./assets/btn-live.svg" alt="Live Site" height="32" /></a>
+        <a href="https://trybrokeros.com"><img src="./btn-live.svg" alt="Live Site" height="32" /></a>
         &nbsp;
-        <a href="https://github.com/trybrokeros/brokeros"><img src="./assets/btn-github.svg" alt="GitHub" height="32" /></a>
+        <a href="https://github.com/trybrokeros/brokeros"><img src="./btn-github.svg" alt="GitHub" height="32" /></a>
         &nbsp;
-        <a href="https://docs.trybrokeros.com"><img src="./assets/btn-docs.svg" alt="Docs" height="32" /></a>
+        <a href="https://docs.trybrokeros.com"><img src="./btn-docs.svg" alt="Docs" height="32" /></a>
       </p>
     </td>
   </tr>
@@ -95,11 +95,11 @@ I am a software engineer who loves building **AI agent systems** and tools that 
 ## Connect
 
 <p align="left">
-  <a href="https://sumama.me"><img src="./assets/connect-portfolio.svg" alt="Portfolio sumama.me" height="52" /></a>
+  <a href="https://sumama.me"><img src="./connect-portfolio.svg" alt="Portfolio sumama.me" height="52" /></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/thesumama"><img src="./assets/connect-linkedin.svg" alt="LinkedIn" height="52" /></a>
+  <a href="https://www.linkedin.com/in/thesumama"><img src="./connect-linkedin.svg" alt="LinkedIn" height="52" /></a>
   &nbsp;
-  <a href="https://x.com/thesumama"><img src="./assets/connect-x.svg" alt="X" height="52" /></a>
+  <a href="https://x.com/thesumama"><img src="./connect-x.svg" alt="X" height="52" /></a>
   &nbsp;
-  <a href="mailto:sumamabusiness1@gmail.com"><img src="./assets/connect-email.svg" alt="Email" height="52" /></a>
+  <a href="mailto:hello@sumama"><img src="./connect-email.svg" alt="Email" height="52" /></a>
 </p>
