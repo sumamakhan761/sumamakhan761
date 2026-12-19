@@ -81,7 +81,8 @@ I am a software engineer who loves building **AI agent systems** and tools that 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![Turborepo](https://img.shields.io/badge/Turborepo-EF4444?logo=turborepo&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare_R2-F38020?logo=cloudflare&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonaws&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?logo=aws&logoColor=white)
+![Datadog](https://img.shields.io/badge/Datadog-9D00FF?logo=datadog&logoColor=white)
 
 <br />
 
